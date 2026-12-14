@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/rendering.dart' show SelectAllSelectionEvent;
 import 'package:flutter/services.dart' show MethodCall, SystemChannels;
 import 'package:flutter_smooth_markdown/flutter_smooth_markdown.dart';

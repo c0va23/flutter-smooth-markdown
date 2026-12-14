@@ -1,7 +1,7 @@
 /// Painter for Kanban diagrams
 library;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../config/responsive_config.dart';
 import '../models/kanban.dart';

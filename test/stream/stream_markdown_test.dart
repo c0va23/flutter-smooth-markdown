@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_smooth_markdown/src/config/markdown_config.dart';
 import 'package:flutter_smooth_markdown/widgets/stream_markdown.dart';
 import 'package:flutter_test/flutter_test.dart';

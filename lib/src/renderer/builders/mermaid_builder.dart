@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../config/style_sheet.dart';
 import '../../mermaid/models/style.dart';

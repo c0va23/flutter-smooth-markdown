@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_smooth_markdown/src/config/style_sheet.dart';
 import 'package:flutter_smooth_markdown/src/parser/ast/markdown_node.dart';
 import 'package:flutter_smooth_markdown/src/renderer/builders/blockquote_builder.dart';
