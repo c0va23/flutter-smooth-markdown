@@ -33,7 +33,7 @@ dependencies:
   highlight: ^0.7.0
 
   # Image handling
-  cached_network_image: ^3.3.0
+  cached_network_image: ^4.1.1
 
   # Math formula rendering
   flutter_math_fork: ^0.7.2
